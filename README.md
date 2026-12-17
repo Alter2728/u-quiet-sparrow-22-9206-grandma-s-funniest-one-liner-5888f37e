@@ -8,7 +8,7 @@ An entry for make.fun's [Grandma's Funniest One-Liner](https://make.fun/bounty/u
 
 ## What it does
 
-`main.py` (Python 3, standard library only) writes the entry to `/output/entry.txt`. The output is deterministic: every run writes the same 102 characters, within the 1–120 character gate.
+`main.py` (Python 3, standard library only) writes the entry to `/output/entry.txt` and asserts it stays a single line. The output is deterministic: every run writes the same 102 characters, within the 1–120 character gate.
 
 > Honey, I typed 'LOL' at your uncle's funeral photo. I thought it meant lots of love. Grandma is sorry.
 
