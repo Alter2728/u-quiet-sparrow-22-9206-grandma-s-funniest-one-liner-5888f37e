@@ -12,7 +12,7 @@ An entry for make.fun's [Grandma's Funniest One-Liner](https://make.fun/bounty/u
 
 > Honey, I typed 'LOL' at your uncle's funeral photo. I thought it meant lots of love. Grandma is sorry.
 
-The joke is grandma's typing itself: she reads LOL as 'lots of love', deploys it in the worst possible place, and apologises in the third person. One read, warm and mortifying at once.
+The humour lands in three beats: grandma innocently reads LOL as 'lots of love', drops it under a funeral photo — the one place laughing out loud is unthinkable — then signs off with a third-person apology that is somehow both mortifying and endearing.
 
 ## Run it
 
