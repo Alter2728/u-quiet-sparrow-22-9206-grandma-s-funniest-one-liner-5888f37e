@@ -24,6 +24,7 @@ def main() -> None:
     assert "\n" not in text and "\r" not in text, "entry must be one line"
     assert 1 <= len(text) <= 120, "entry must be 1-120 characters"
     assert text.strip(), "entry must not be only whitespace"
+    assert text.startswith("Honey,"), "grandma opens with an endearment"
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(text)
 
